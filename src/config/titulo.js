@@ -1,1 +1,1 @@
-module.exports = 'Ecored Base PKG'
+module.exports = 'Planeación y ejecución del levantamiento topográfico de terrenos agrícolas'
