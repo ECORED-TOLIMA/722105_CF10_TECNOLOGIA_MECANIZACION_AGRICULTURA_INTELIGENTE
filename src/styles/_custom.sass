@@ -111,6 +111,115 @@ figcaption
   &-1
     background-color: $color-primario
 
+//- ===========================================================================
+//- TEMA 1
+//- ===========================================================================
+//- Bloques de color planos. Una clase por PAR (relleno, radio) leído del rect del XD;
+//- todos éstos salen «SIN r» en el inventario, así que van cuadrados.
+.bg-1
+  background-color: $color-primario-v         //- #C2F6A0
+.bg-2
+  background-color: $color-secundario-vc      //- #F8EDD3
+.bg-3
+  background-color: $color-secundario-v       //- #E9D2A7
+.bg-4
+  background-color: $color-acento-contenido-v //- #FFC96D
+//- El bloque «Para reflexionar» del cierre: 1020x152 #1A5307 con el texto en blanco y un
+//- cuadro de 84x153 #A0E57E a la izquierda, que es el que lleva el icono.
+.bg-5
+  background-color: $color-primario-vo        //- #1A5307
+  color: $white
+  p, b, strong
+    color: $white
+
+//- Píldora de tercer nivel. No existe en el kit: se mide del XD. Círculo de 50 que arranca
+//- en el borde del contenido (x=186) y barra de 50 de alto desde x=211 con las esquinas
+//- DERECHAS a 30; el texto empieza en 251, o sea 40 dentro de la barra.
+.titulo-tercer-nivel
+  display: flex
+  align-items: center
+  margin-bottom: 24px
+  &__icono
+    width: 50px
+    height: 50px
+    border-radius: 50%
+    background-color: $color-primario-vo
+    display: flex
+    align-items: center
+    justify-content: center
+    flex: 0 0 auto
+    position: relative
+    z-index: 1
+    img
+      width: 28px
+  &__texto
+    background-color: $color-acento-contenido-v
+    border-radius: 0 25px 25px 0
+    min-height: 50px
+    display: flex
+    align-items: center
+    padding: 6px 30px 6px 40px
+    margin-left: -25px
+    h3
+      margin-bottom: 0
+
+//- AcordionA del 1.2. El kit deja las tarjetas blancas y el botón gris; el XD pinta la
+//- abierta #F8EDD3, las cerradas #E8D5D5 (las dos con radio 20) y el botón en un círculo de
+//- 42 #982C03 con el chevron blanco.
+.acordion--t1
+  .tarjeta
+    background-color: $color-acento-botones-vc
+    &.acordion__activo
+      background-color: $color-secundario-vc
+  .acordion__accion__btn--a,
+  .acordion__accion__btn--b
+    background-color: $color-acento-botones
+    i
+      color: $white
+
+//- LineaTiempoD del 1.3. Badge de 40x40 r=5 y barra de 653 r=5: cerrados los dos #E8D5D5,
+//- abierto el badge #982C03 (el número lo pone en blanco `textColor()`) y la barra #F8EDD3.
+//- Los puntos de unión son #D2E1F1 en el XD y el kit los trae en #D8ECFF.
+.linea-tiempo-d--t1
+  .linea-tiempo-d__item
+    &__number,
+    &__content
+      background-color: $color-acento-botones-vc
+    &__dots:after
+      border-left-color: $color-sistema-d
+    &--selected
+      .linea-tiempo-d__item__content
+        background-color: $color-secundario-vc
+
+//- Tablas 1 y 2. El kit deja el `thead` en su gris pase lo que pase. Medido en el PDF:
+//- cabecera #FFE8CE con el texto oscuro, filas alternas #F6F6F6/blanco y un divisor
+//- vertical #AFAFAF sólo en el cuerpo. Los divisores caen en x=497 y 957 sobre un bloque
+//- de 290..1309, o sea 20,3 % / 45,1 % / 34,6 %.
+.tabla-a.tabla--t1
+  thead
+    border-top: none
+    background-color: $color-acento-contenido-vc
+    color: $color-sistema-texto
+  th
+    border: none
+    padding: 14px 20px
+  td
+    border: none
+    border-right: solid 1px #AFAFAF
+    padding: 17px 20px
+    &:last-child
+      border-right: none
+  tbody tr:nth-child(odd)
+    background-color: $color-sistema-h
+  tbody tr:nth-child(even)
+    background-color: $white
+  th:nth-child(1), td:nth-child(1)
+    width: 20.3%
+  th:nth-child(2), td:nth-child(2)
+    width: 45.1%
+  th:nth-child(3), td:nth-child(3)
+    width: 34.6%
+
 
 
 
