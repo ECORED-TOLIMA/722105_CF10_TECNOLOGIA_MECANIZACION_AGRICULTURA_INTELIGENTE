@@ -63,13 +63,40 @@
 figcaption 
     font-weight: normal !important
 
-.banner-interno__titulo__icono i
-    color: $color-acento-botones !important;
+//- El kit pinta el disco del icono en blanco con el glifo del color del banner. El XD (mesa
+//- «Banner», pág. 9 del PDF) lo pone al revés: disco #12263F y glifo blanco.
+.banner-interno__titulo__icono
+  background-color: $color-sistema-texto !important
+  i
+    color: $white !important
+
+//- El kit reutiliza el fondo del hero para la cabecera de sección; el XD dibuja una banda
+//- propia de 1600x178 en la mesa «Banner» (`Enmascarar grupo 1187784`).
+.banner-interno__fondo
+  background-image: url(../assets/curso/banner-interno.png) !important
 
 
 /**************************************************************/
 /***CUSTOM STYLES***/
 /**************************************************************/
+
+//- CAJONES -----------------------------------------------------------------
+//- El kit aclara el color base con `color.adjust(..., $lightness: N%)` y da un tono
+//- aproximado. El XD trae el cuerpo escrito en su hoja de paleta: es la «variable clara»
+//- (VC) de cada color, y ésa es la que se pinta. La pestaña mide 25x8 en el XD (el kit la
+//- deja en 25x10).
+.cajon
+  &:before
+    height: 8px
+  &.color-primario
+    background-color: $color-primario-vc
+  &.color-secundario
+    background-color: $color-secundario-vc
+  &.color-acento-contenido
+    background-color: $color-acento-contenido-vc
+  &.color-acento-botones
+    background-color: $color-acento-botones-vc
+
 .p-full-width
   padding: 3rem 3.5rem!important;
 .bg-full-width
