@@ -85,8 +85,9 @@ traía diez archivos `imagen1..10.png` que son de otro curso y además venían *
 
 **Qué hice:** construir las **diez** imágenes (una por pregunta que el kit muestra) con el
 lenguaje gráfico de este curso: el arco, las hojas, el rayado, el aro y los puntos de la
-portada —exportados del propio `.xd`— y una foto distinta del curso en cada una. El guion está
-en `docs/piezas/gen_actividad_imgs.py` para poder rehacerlas.
+portada —exportados del propio `.xd`— y una foto distinta del curso en cada una. El guion que
+las compone está en el taller (`docs/cf10-722105/gen_actividad_imgs.py`), con las cinco piezas,
+para poder rehacerlas.
 **Qué falta:** si el diseñador prefiere otras fotos o su propio juego de imágenes, se sustituyen.
 
 ---
