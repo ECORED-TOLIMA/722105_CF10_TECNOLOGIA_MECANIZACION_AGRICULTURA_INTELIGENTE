@@ -157,7 +157,7 @@
 
     .row.align-items-start.mt-4
       .col-lg-8
-        LineaTiempoD.linea-tiempo-d--t1.color-acento-botones
+        LineaTiempoD.linea-tiempo-d--cf10.color-acento-botones
           .row(numero="1" titulo="Identificación del punto de estación")
             .col-12
               p.mb-0 Localizar el mojón, clavo o estaca y comprobar que su identificación coincida con la registrada en el plano o en la ficha de campo. Determinar cuál es la marca exacta sobre la que se debe centrar el instrumento.
@@ -318,7 +318,7 @@
       .col-lg-8
         p Un dron equipado con una cámara puede capturar fotografías aéreas superpuestas. La fotogrametría relaciona puntos visibles en varias imágenes para reconstruir la forma y la posición de elementos del terreno. La calidad del resultado depende, entre otros factores, de la planificación del vuelo, la visibilidad del suelo, la calidad de las fotografías y la forma en que se vinculan las imágenes con las referencias del levantamiento.
         p Según el objetivo del trabajo, el procesamiento puede generar distintos productos. Los siguientes se utilizan para interpretar el lote y su relieve:
-        LineaTiempoD.linea-tiempo-d--t1.color-acento-botones
+        LineaTiempoD.linea-tiempo-d--cf10.color-acento-botones
           .row(numero="1" titulo="Ortoimagen")
             .col-12
               p.mb-0 Es una imagen aérea corregida geométricamente para reducir las distorsiones producidas por la inclinación de la cámara y las variaciones del relieve. Permite observar y ubicar elementos visibles del terreno, como caminos, canales, cercas y zonas cultivadas. Si su resolución y exactitud son adecuadas para el trabajo, también puede utilizarse para medir distancias o estimar superficies en planta.

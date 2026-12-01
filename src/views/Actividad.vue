@@ -1,15 +1,15 @@
 <template lang="pug">
-  .curso-main-container.pb-3
-    BannerInterno(icono="far fa-question-circle" titulo="Actividad didáctica")
-    .container.tarjeta.tarjeta--blanca.p-4.p-md-5
-      // Para cuestionario usar: <ActividadController :cuestionario="cuestionario"/>
-      // Para parrafo usar: <ActividadController :parrafo="parrafo"/>
-      #Actividad                
-      <ActividadController :cuestionario="cuestionario"/>
-  
-  </template>
+.curso-main-container.pb-3
+  BannerInterno(icono="far fa-question-circle" titulo="Actividad didáctica")
+  .container.tarjeta.tarjeta--blanca.p-4.p-md-5
+    #Actividad
+    ActividadController(:cuestionario="cuestionario")
+
+</template>
 
 <script>
+//- GENERADO por `scripts/gen_actividad.py` desde `722105_CF10_AD.docx`.
+//- No editar a mano: volver a correr el script si cambia el docx.
 import ActividadController from '@ecored-sena/boulder-kit/plugin/components/actividad/ActividadController.vue'
 
 export default {
@@ -19,489 +19,691 @@ export default {
   },
   data: () => ({
     cuestionario: {
-      tema: 'Microcontroladores y sensores',
+      tema: 'Planeación y ejecución del levantamiento topográfico de terrenos agrícolas',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> Evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b>Objetivo:</b> verificar la aplicación de criterios técnicos para realizar levantamientos topográficos en terrenos agrícolas mediante ejercicios basados en situaciones de campo.',
+      // el kit sólo muestra 10 de las 20: barajar es OBLIGATORIO
       barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
-      titulo_reprobado: 'VUELVA A INTENTARLO.',
+      titulo_reprobado: 'VUELVE A INTENTARLO',
+      // `mensaje_final_*`, NO `mensaje_*`: es el nombre que lee
+      // `actividadCuestionario/Actividad.vue` del kit (1.0.9). Con el nombre corto los dos
+      // mensajes finales del docx no se pintan nunca y no salta ningún error.
+      mensaje_final_aprobado:
+        'Ha superado la actividad y demuestra sólidos conocimientos sobre el componente formativo.',
+      mensaje_final_reprobado:
+        'No ha superado la actividad. Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
       preguntas: [
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            'Entre dos puntos de una ladera, la distancia inclinada es de 15 m y el desnivel es de 9 m. ¿Cuál es la distancia horizontal entre los puntos?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: '6 m',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
+              texto: '12 m',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
+              texto: '18 m',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
+              texto: '24 m',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los fundamentos del levantamiento topográfico agrícola y de los criterios que orientan la planeación del trabajo de campo, la medición del terreno y la selección del método de nivelación.',
           mensaje_incorrecto:
-            'Lo sentimos, su respuesta no es la correcta. <em>Board</em> del <em>software</em> EAGLE.',
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 2,
           texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
+            'El fondo de una acequia desciende 45 cm en un tramo de 15 m horizontales. ¿Cuál es la magnitud de la pendiente?',
+          imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: '0,3 %',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Auto</em>',
+              texto: '1,5 %',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Text</em>',
-              esCorrecta: true,
+              texto: '6 %',
+              esCorrecta: false,
             },
             {
               id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
+              texto: '3 %',
+              esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los fundamentos del levantamiento topográfico agrícola y de los criterios que orientan la planeación del trabajo de campo, la medición del terreno y la selección del método de nivelación.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: '@/assets/actividad/imagen1.png',
+          texto:
+            'Un lote tiene un área de 18.000 m². ¿A cuántas hectáreas equivale?',
+          imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Para borrar conexiones.',
-              esCorrecta: false,
+              texto: '1,8 ha',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: '0,18 ha',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Para agregar nuevas capas.',
+              texto: '18 ha',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
-              esCorrecta: true,
+              texto: '180 ha',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los fundamentos del levantamiento topográfico agrícola y de los criterios que orientan la planeación del trabajo de campo, la medición del terreno y la selección del método de nivelación.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
+            'Dos secciones consecutivas de un canal tienen áreas de corte de 0,80 m² y 1,60 m². Si están separadas por 8 m, ¿qué volumen de corte se estima mediante el método de las áreas medias?',
+          imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Text</em>',
+              texto: '6,40 m³',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Layer</em>',
+              texto: '12,80 m³',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Board</em>',
+              texto: '9,60 m³',
               esCorrecta: true,
             },
             {
               id: 'd',
-              texto: '<em>Route</em>',
+              texto: '19,20 m³',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los fundamentos del levantamiento topográfico agrícola y de los criterios que orientan la planeación del trabajo de campo, la medición del terreno y la selección del método de nivelación.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+          texto:
+            'Para diseñar el drenaje de un lote se requiere representar en un mismo plano los linderos y las diferencias de altura. ¿Qué rama de la topografía integra ambas mediciones?',
+          imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
-              esCorrecta: true,
+              texto: 'Planimetría.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
+              texto: 'Altimetría.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
+              texto: 'Geodesia.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
-              esCorrecta: false,
+              texto: 'Planialtimetría.',
+              esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los fundamentos del levantamiento topográfico agrícola y de los criterios que orientan la planeación del trabajo de campo, la medición del terreno y la selección del método de nivelación.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 6,
           texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+            'Antes de seleccionar los equipos y organizar la cuadrilla, ¿qué se debe definir al planear un levantamiento topográfico?',
+          imagen: '@/assets/actividad/imagen6.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Borrar componentes.',
+              texto: 'El número de estaciones y el orden del recorrido.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
+              texto: 'El propósito del levantamiento y la precisión requerida.',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
+              texto: 'El modelo de equipo y la cantidad de baterías.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Seleccionar y editar capas.',
+              texto: 'El número de integrantes y sus funciones en campo.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los fundamentos del levantamiento topográfico agrícola y de los criterios que orientan la planeación del trabajo de campo, la medición del terreno y la selección del método de nivelación.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 7,
           texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+            'Una cuadrilla instala la estación total en un punto desde el cual puede observar y medir varios vértices del lote. ¿Qué método planimétrico está aplicando?',
+          imagen: '@/assets/actividad/imagen7.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
+              texto: 'Poligonal.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
-              esCorrecta: true,
+              texto: 'Intersección.',
+              esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
-              esCorrecta: false,
+              texto: 'Radiación.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
+              texto: 'Nivelación geométrica.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los fundamentos del levantamiento topográfico agrícola y de los criterios que orientan la planeación del trabajo de campo, la medición del terreno y la selección del método de nivelación.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 8,
           texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
-          imagen: '@/assets/actividad/imagen2.png',
+            '¿Qué entidad establece las especificaciones técnicas de la cartografía básica oficial en Colombia?',
+          imagen: '@/assets/actividad/imagen8.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
+              texto: 'Instituto Geográfico Agustín Codazzi (IGAC).',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'Agencia Nacional de Tierras (ANT).',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'Instituto de Hidrología, Meteorología y Estudios Ambientales (IDEAM).',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Departamento Administrativo Nacional de Estadística (DANE).',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los fundamentos del levantamiento topográfico agrícola y de los criterios que orientan la planeación del trabajo de campo, la medición del terreno y la selección del método de nivelación.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 9,
           texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Qué superficie de referencia se aproxima al nivel medio del mar y se utiliza para relacionar las alturas elipsoidales con las alturas físicas?',
+          imagen: '@/assets/actividad/imagen9.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'El elipsoide.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'El plano de proyección.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'El geoide.',
               esCorrecta: true,
             },
+            {
+              id: 'd',
+              texto: 'El origen de coordenadas.',
+              esCorrecta: false,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los fundamentos del levantamiento topográfico agrícola y de los criterios que orientan la planeación del trabajo de campo, la medición del terreno y la selección del método de nivelación.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 10,
           texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: '@/assets/actividad/imagen3.png',
+            'Para comparar dos levantamientos realizados en distintas temporadas, ¿qué elementos permiten conservar las mismas referencias de posición y altura?',
+          imagen: '@/assets/actividad/imagen10.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Los puntos de control con coordenadas y cotas conocidas.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto:
+                'Los puntos del lindero registrados únicamente en un croquis.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Las estaciones temporales ubicadas por facilidad de acceso.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Los puntos de detalle sin coordenadas ni cotas verificadas.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los fundamentos del levantamiento topográfico agrícola y de los criterios que orientan la planeación del trabajo de campo, la medición del terreno y la selección del método de nivelación.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 11,
           texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: '@/assets/actividad/imagen3.png',
+            'El azimut de la dirección de A hacia B es de 45°. ¿Cuál es el contraazimut, medido de B hacia A?',
+          imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: '135°',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: '180°',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: '315°',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: '225°',
               esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los fundamentos del levantamiento topográfico agrícola y de los criterios que orientan la planeación del trabajo de campo, la medición del terreno y la selección del método de nivelación.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
+            '¿Cómo se llama la proyección cartográfica basada en MAGNA-SIRGAS que se presenta como referencia para la cartografía oficial de Colombia?',
+          imagen: '@/assets/actividad/imagen2.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Universal Transversa de Mercator.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Origen Nacional.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Mercator Web.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Cónica Conforme de Lambert.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los fundamentos del levantamiento topográfico agrícola y de los criterios que orientan la planeación del trabajo de campo, la medición del terreno y la selección del método de nivelación.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 13,
+          texto:
+            'Un receptor GNSS obtiene por internet las correcciones de una red de estaciones de referencia. ¿Qué protocolo permite esa transmisión?',
           imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'NTRIP.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'RTK.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'RTX.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'UHF.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 13,
-          texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los fundamentos del levantamiento topográfico agrícola y de los criterios que orientan la planeación del trabajo de campo, la medición del terreno y la selección del método de nivelación.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+            '¿Qué función cumple el emisor rotatorio de un sistema de nivelación láser?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Medir distancias inclinadas mediante un prisma.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Recibir correcciones de una red satelital.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Generar un plano de referencia para el receptor.',
               esCorrecta: true,
             },
+            {
+              id: 'd',
+              texto: 'Registrar la pendiente a partir de fotografías.',
+              esCorrecta: false,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los fundamentos del levantamiento topográfico agrícola y de los criterios que orientan la planeación del trabajo de campo, la medición del terreno y la selección del método de nivelación.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
+            'Cerca de una estructura metálica, parte de la señal satelital rebota antes de llegar al receptor GNSS. ¿Cómo se denomina este efecto?',
+          imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Retraso atmosférico.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Multitrayecto.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Error de reloj.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Mala geometría satelital.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los fundamentos del levantamiento topográfico agrícola y de los criterios que orientan la planeación del trabajo de campo, la medición del terreno y la selección del método de nivelación.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 16,
+          texto:
+            '¿Qué producto de la fotogrametría con drones permite observar el lote en una imagen corregida geométricamente?',
+          imagen: '@/assets/actividad/imagen6.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Modelo digital de elevación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Nube de puntos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Perfil longitudinal.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Ortofoto.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los fundamentos del levantamiento topográfico agrícola y de los criterios que orientan la planeación del trabajo de campo, la medición del terreno y la selección del método de nivelación.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 17,
+          texto:
+            'En una nivelación geométrica, la cota del punto de referencia es de 100,00 m. La vista atrás es de 1,45 m y la vista adelante es de 0,90 m. ¿Cuál es la cota del nuevo punto?',
+          imagen: '@/assets/actividad/imagen7.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: '99,45 m',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: '100,55 m',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: '101,45 m',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: '102,35 m',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los fundamentos del levantamiento topográfico agrícola y de los criterios que orientan la planeación del trabajo de campo, la medición del terreno y la selección del método de nivelación.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 18,
+          texto:
+            '¿Qué procedimiento se utiliza para verificar si la línea de mira de un nivel óptico requiere ajuste?',
+          imagen: '@/assets/actividad/imagen8.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Prueba de las dos estacas.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Medición de la altura del trípode.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Centrado de la burbuja circular.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Enfoque del retículo y de la mira.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-      ],
-      mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',
-      mensaje_final_reprobado:
-        'Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
-    },
-    parrafo: {
-      tema: 'Comprendiendo el diseño de presupuestos y estrategias de ahorro',
-      titulo: 'Completar frases',
-      introduccion:
-        '<b> Objetivo:</b> identificar conceptos clave relacionados con el presupuesto personal, la cultura del ahorro y la planificación financiera.',
-      instruccion:
-        'Complete correctamente los enunciados con la palabra que falta según los contenidos estudiados en el componente formativo.',
-      imagen: '@/assets/actividad/imagen1.png',
-      barajarPreguntas: true,
-      textos: [
-        {
-          id: 1,
-          texto:
-            'El [respuesta] personal es una herramienta que permite proyectar ingresos y egresos para mantener la estabilidad económica.',
-          respuesta: 'presupuesto',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los fundamentos del levantamiento topográfico agrícola y de los criterios que orientan la planeación del trabajo de campo, la medición del terreno y la selección del método de nivelación.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
-          id: 2,
+          id: 19,
           texto:
-            'La constancia en el cumplimiento del presupuesto refleja un alto nivel de [respuesta] financiera.',
-          respuesta: 'disciplina',
+            'Para calibrar un agronivel, se marca la posición de la plomada sobre el travesaño y luego se obtiene una segunda marca al intercambiar la posición de las patas. ¿Dónde se ubica la marca de nivel?',
+          imagen: '@/assets/actividad/imagen9.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'En la primera marca de la plomada.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'En la segunda marca de la plomada.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'En el extremo más alto del travesaño.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'En el punto medio entre ambas marcas.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los fundamentos del levantamiento topográfico agrícola y de los criterios que orientan la planeación del trabajo de campo, la medición del terreno y la selección del método de nivelación.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
-          id: 3,
+          id: 20,
           texto:
-            'Ahorrar no es lo que sobra, sino lo que se [respuesta] guardar antes de gastar.',
-          respuesta: 'planifica',
-        },
-        {
-          id: 4,
-          texto:
-            'Un gasto innecesario que puede eliminarse sin afectar la calidad de vida básica se denomina gasto [respuesta].',
-          respuesta: 'discrecional',
-        },
-        {
-          id: 5,
-          texto:
-            'La cultura del ahorro promueve el uso responsable de los [respuesta] disponibles.',
-          respuesta: 'recursos',
-        },
-        {
-          id: 6,
-          texto:
-            'El estado de [respuesta] personales permite analizar la relación entre ingresos y egresos en un periodo determinado.',
-          respuesta: 'resultados',
-        },
-        {
-          id: 7,
-          texto:
-            'Cuando los ingresos son mayores que los egresos se generan una [respuesta] que puede destinarse al ahorro.',
-          respuesta: 'utilidad',
-        },
-        {
-          id: 8,
-          texto:
-            'Uno de los beneficios de ejecutar un presupuesto es la reducción del [respuesta] financiero.',
-          respuesta: 'estrés',
-        },
-        {
-          id: 9,
-          texto:
-            'Evitar gastos impulsivos y mantener límites presupuestales refleja [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 10,
-          texto:
-            'Contar con un fondo de [respuesta] permite enfrentar gastos inesperados sin afectar el presupuesto.',
-          respuesta: 'emergencia',
+            'Se necesita medir rápidamente una cuadrícula de cientos de puntos en un lote agrícola extenso, con cielo despejado, cobertura para recibir correcciones y una tolerancia compatible con el método satelital. ¿Qué método conviene seleccionar?',
+          imagen: '@/assets/actividad/imagen10.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Nivelación geométrica con nivel óptico.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Nivelación manual con nivel de manguera.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Nivelación con GNSS en modo RTK.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Nivelación manual con agronivel.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los fundamentos del levantamiento topográfico agrícola y de los criterios que orientan la planeación del trabajo de campo, la medición del terreno y la selección del método de nivelación.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
       ],
     },
   }),
 }
 </script>
+
+<style lang="sass"></style>

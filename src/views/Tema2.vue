@@ -155,7 +155,7 @@
 
     p.mt-4(data-aos="fade-down") La siguiente línea de tiempo recorre los principales cambios normativos y técnicos relacionados con los levantamientos topográficos en Colombia. Cada hito explica qué se estableció o modificó y en qué tipo de trabajo se consulta esa referencia:
 
-    LineaTiempoE.linea-tiempo-e--t2.mt-4
+    LineaTiempoE.linea-tiempo-e--cf10.mt-4
       .row(titulo="2018")
         .col-12
           .row.align-items-start

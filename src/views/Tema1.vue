@@ -152,7 +152,7 @@
 
     .row.justify-content-center.align-items-start.mt-4
       .col-lg-7
-        LineaTiempoD.linea-tiempo-d--t1.color-acento-botones
+        LineaTiempoD.linea-tiempo-d--cf10.color-acento-botones
           .row(numero="1" titulo="Seno")
             .col-12
               p Relaciona el cateto opuesto con la hipotenusa. El desnivel se obtiene al multiplicar la distancia inclinada por el seno de α.
