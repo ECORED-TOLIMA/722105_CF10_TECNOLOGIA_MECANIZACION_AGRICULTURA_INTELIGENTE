@@ -126,6 +126,8 @@ figcaption
   background-color: $color-acento-contenido-v //- #FFC96D
 .bg-6
   background-color: $color-primario-vc        //- #EEFFDB
+.bg-7
+  background-color: $color-primario           //- #A0E57E
 //- El bloque «Para reflexionar» del cierre: 1020x152 #1A5307 con el texto en blanco y un
 //- cuadro de 84x153 #A0E57E a la izquierda, que es el que lleva el icono.
 .bg-5
@@ -356,3 +358,35 @@ figcaption
       justify-content: center
   .img-infografica__card
     width: 372px
+
+//- ===========================================================================
+//- TEMA 4
+//- ===========================================================================
+//- Fila de tarjetas con `:hover` del 4.4. El XD dibuja la tercera tarjeta en el estado «con
+//- over» y lo rotula «Mouse over ↑»: reposo #E8D5D5 con el aro del icono #982C03, y al pasar
+//- el ratón #FFE8CE con el aro #FEB241. Ninguno de los cuatro modificadores del kit da esa
+//- pareja, así que va un modificador propio sobre `.tarjeta--boton`.
+.tarjeta--boton-cf10
+  background-color: $color-acento-botones-vc
+  &:active, &:focus, &:hover
+    background-color: $color-acento-contenido-vc
+    *
+      color: $color-sistema-texto
+    .icono-doble
+      img
+        opacity: 0
+      .icono-doble__over
+        opacity: 1
+
+//- Los dos estados del icono van apilados y se cruzan con `opacity`: así no hay salto de
+//- maquetación ni una segunda petición al pasar el ratón.
+.icono-doble
+  position: relative
+  display: inline-block
+  img
+    transition: opacity .3s ease-in-out
+  &__over
+    position: absolute
+    top: 0
+    left: 0
+    opacity: 0
