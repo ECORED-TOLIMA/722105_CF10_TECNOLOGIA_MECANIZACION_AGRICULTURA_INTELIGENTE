@@ -132,6 +132,13 @@ figcaption
   p, b, strong
     color: $white
 
+//- Radios sueltos. El `r` sale del rect del XD, no se redondea a granel: hay bloques del
+//- mismo color con y sin radio en la misma pantalla.
+.r-10
+  border-radius: 10px
+.r-20
+  border-radius: 20px
+
 //- Píldora de tercer nivel. No existe en el kit: se mide del XD. Círculo de 50 que arranca
 //- en el borde del contenido (x=186) y barra de 50 de alto desde x=211 con las esquinas
 //- DERECHAS a 30; el texto empieza en 251, o sea 40 dentro de la barra.
@@ -191,11 +198,11 @@ figcaption
       .linea-tiempo-d__item__content
         background-color: $color-secundario-vc
 
-//- Tablas 1 y 2. El kit deja el `thead` en su gris pase lo que pase. Medido en el PDF:
-//- cabecera #FFE8CE con el texto oscuro, filas alternas #F6F6F6/blanco y un divisor
-//- vertical #AFAFAF sólo en el cuerpo. Los divisores caen en x=497 y 957 sobre un bloque
-//- de 290..1309, o sea 20,3 % / 45,1 % / 34,6 %.
-.tabla-a.tabla--t1
+//- Tablas del curso. El kit deja el `thead` en su gris pase lo que pase. Medido en el PDF:
+//- cabecera #FFE8CE con el texto oscuro, filas alternas #F6F6F6/blanco y un divisor vertical
+//- #AFAFAF sólo en el cuerpo. El ancho de cada columna sale del divisor y del centro de cada
+//- `th`, que el diseño pinta centrado.
+.tabla-a.tabla--cf10
   thead
     border-top: none
     background-color: $color-acento-contenido-vc
@@ -213,12 +220,55 @@ figcaption
     background-color: $color-sistema-h
   tbody tr:nth-child(even)
     background-color: $white
+
+//- Tres columnas: divisores en x=497 y 957 sobre un bloque de 290..1309.
+.tabla-a.tabla--3col
   th:nth-child(1), td:nth-child(1)
     width: 20.3%
   th:nth-child(2), td:nth-child(2)
     width: 45.1%
   th:nth-child(3), td:nth-child(3)
     width: 34.6%
+
+//- Cuatro columnas (Tabla 3): el divisor dibujado cae en 498 y los centros de los `th`
+//- (395, 640, 898, 1159) sitúan los otros dos en 782 y 1014.
+.tabla-a.tabla--4col
+  th:nth-child(1), td:nth-child(1)
+    width: 20.4%
+  th:nth-child(2), td:nth-child(2)
+    width: 27.9%
+  th:nth-child(3), td:nth-child(3)
+    width: 22.8%
+  th:nth-child(4), td:nth-child(4)
+    width: 28.9%
+
+//- ===========================================================================
+//- TEMA 2
+//- ===========================================================================
+//- El panel que abre el tema y el del 2.4 son `.bloque-texto-g` del kit sobre el verde
+//- oscuro de la paleta (#1A5307), que no es ninguno de los cuatro colores con modificador.
+.bloque-texto-g--t2
+  background-color: $color-primario-vo
+
+//- Línea de tiempo del 2.4 (`LineaTiempoE`). El kit pone el hilo al 25 % del ancho; el XD lo
+//- dibuja en x=363 sobre un contenido de 186..1414, o sea al 14,6 %. El hilo es un rect de
+//- 5 px #B0C0D2 y el punto, un aro #CBCBCB de 20 con el centro blanco.
+.linea-tiempo-e--t2
+  &:before
+    left: 14.6%
+    background: $color-sistema-c
+  .linea-tiempo-e__item
+    padding: 14px 0
+    &__header
+      width: 14.6%
+      &:before
+        border-color: #CBCBCB
+    &__body
+      width: 85.4%
+  @media (max-width: $bp-max-xs)
+    .linea-tiempo-e__item
+      &__header, &__body
+        width: 100%
 
 
 

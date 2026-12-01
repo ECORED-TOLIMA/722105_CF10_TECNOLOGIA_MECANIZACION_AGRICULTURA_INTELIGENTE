@@ -207,7 +207,7 @@
         .titulo-sexto.color-acento-contenido
           h5 Tabla 1.
           span Métodos básicos de cálculo de áreas y volúmenes
-        .tabla-a.tabla--t1.color-acento-contenido
+        .tabla-a.tabla--cf10.tabla--3col.color-acento-contenido
           table
             thead
               tr
@@ -277,7 +277,7 @@
         .titulo-sexto.color-acento-contenido
           h5 Tabla 2.
           span Conversiones frecuentes en topografía agrícola
-        .tabla-a.tabla--t1.color-acento-contenido
+        .tabla-a.tabla--cf10.tabla--3col.color-acento-contenido
           table
             thead
               tr
