@@ -128,6 +128,8 @@ figcaption
   background-color: $color-primario-vc        //- #EEFFDB
 .bg-7
   background-color: $color-primario           //- #A0E57E
+.bg-8
+  background-color: $color-terciario          //- #FFA698
 //- El bloque «Para reflexionar» del cierre: 1020x152 #1A5307 con el texto en blanco y un
 //- cuadro de 84x153 #A0E57E a la izquierda, que es el que lleva el icono.
 .bg-5
@@ -390,3 +392,51 @@ figcaption
     top: 0
     left: 0
     opacity: 0
+
+//- Cuatro columnas, reparto C (Tabla 10): centros de los `th` en 397, 602, 843 y 1132 sobre
+//- un bloque de 291..1310.
+.tabla-a.tabla--4col-c
+  th:nth-child(1), td:nth-child(1)
+    width: 20.5%
+  th:nth-child(2), td:nth-child(2)
+    width: 20.1%
+  th:nth-child(3), td:nth-child(3)
+    width: 26.5%
+  th:nth-child(4), td:nth-child(4)
+    width: 32.9%
+
+//- Tres columnas, reparto C (Tabla 11): centros de los `th` en 429, 723 y 1100. El único
+//- divisor que dibuja el XD (498) dejaría el primer `th` fuera de su columna, así que mandan
+//- los centros del texto.
+.tabla-a.tabla--3col-c
+  th:nth-child(1), td:nth-child(1)
+    width: 27.1%
+  th:nth-child(2), td:nth-child(2)
+    width: 30.6%
+  th:nth-child(3), td:nth-child(3)
+    width: 42.3%
+
+//- ===========================================================================
+//- TEMA 5
+//- ===========================================================================
+//- Lista numerada del 5.2. La viñeta del kit es un cuadro de 24 del acento con el número en
+//- BLANCO; el XD lo escribe en #12263F sobre el mismo naranja. El separador del XD es
+//- #AFAFAF, no el #B0C0D2 del kit.
+.lista-ol--cuadro__vineta
+  color: $color-sistema-texto
+.lista-ol--separador
+  li
+    border-bottom-color: #AFAFAF
+
+//- Cuando el ítem lleva un título y un párrafo, la viñeta `inline-block` y el bloque de texto
+//- se parten en dos líneas y el número queda encima del título. El propio kit deja previsto
+//- el `display: flex` del `li` (lo tiene comentado).
+.lista-ol--cuadro.lista-ol--bloque
+  padding-left: 0
+  li
+    display: flex
+    //- Sólo el bloque de texto crece: con `> div` a secas la viñeta también recibía
+    //- `flex: 1` y `min-width: 0`, se estiraba a 166 px y robaba el ancho al párrafo.
+    > div:not(.lista-ol--cuadro__vineta)
+      flex: 1 1 auto
+      min-width: 0
