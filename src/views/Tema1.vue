@@ -77,7 +77,7 @@
 
     .row.justify-content-center.mt-4
       .col-lg-10
-        AcordionA.acordion--t1(tipo="b")
+        AcordionA.acordion--cf10(tipo="b")
           .row(titulo="Ángulo horizontal")
             .col-12
               p Se mide en el plano horizontal entre dos direcciones que parten de un mismo punto. En topografía, permite determinar la abertura entre dos alineamientos tal como se verían desde arriba. Esta medición se utiliza para representar cambios de dirección en linderos, ejes de canales y recorridos de una poligonal. Para registrarla correctamente, se identifica la dirección que sirve de referencia y aquella hacia la que se realiza la segunda visual.

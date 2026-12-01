@@ -124,6 +124,8 @@ figcaption
   background-color: $color-secundario-v       //- #E9D2A7
 .bg-4
   background-color: $color-acento-contenido-v //- #FFC96D
+.bg-6
+  background-color: $color-primario-vc        //- #EEFFDB
 //- El bloque «Para reflexionar» del cierre: 1020x152 #1A5307 con el texto en blanco y un
 //- cuadro de 84x153 #A0E57E a la izquierda, que es el que lleva el icono.
 .bg-5
@@ -173,7 +175,7 @@ figcaption
 //- AcordionA del 1.2. El kit deja las tarjetas blancas y el botón gris; el XD pinta la
 //- abierta #F8EDD3, las cerradas #E8D5D5 (las dos con radio 20) y el botón en un círculo de
 //- 42 #982C03 con el chevron blanco.
-.acordion--t1
+.acordion--cf10
   .tarjeta
     background-color: $color-acento-botones-vc
     &.acordion__activo
@@ -221,7 +223,8 @@ figcaption
   tbody tr:nth-child(even)
     background-color: $white
 
-//- Tres columnas: divisores en x=497 y 957 sobre un bloque de 290..1309.
+//- Tres columnas, reparto A (Tablas 1, 2 y 4): divisores en x=497 y 957 sobre un bloque de
+//- 290..1309.
 .tabla-a.tabla--3col
   th:nth-child(1), td:nth-child(1)
     width: 20.3%
@@ -230,8 +233,18 @@ figcaption
   th:nth-child(3), td:nth-child(3)
     width: 34.6%
 
-//- Cuatro columnas (Tabla 3): el divisor dibujado cae en 498 y los centros de los `th`
-//- (395, 640, 898, 1159) sitúan los otros dos en 782 y 1014.
+//- Tres columnas, reparto B (Tablas 6 y 7): el divisor dibujado cae en 500 y los centros de
+//- los `th` (407, 727, 1090) ponen el segundo en 905.
+.tabla-a.tabla--3col-b
+  th:nth-child(1), td:nth-child(1)
+    width: 20.5%
+  th:nth-child(2), td:nth-child(2)
+    width: 39.7%
+  th:nth-child(3), td:nth-child(3)
+    width: 39.8%
+
+//- Cuatro columnas, reparto A (Tabla 3): el divisor dibujado cae en 498 y los centros de los
+//- `th` (395, 640, 898, 1159) sitúan los otros dos en 782 y 1014.
 .tabla-a.tabla--4col
   th:nth-child(1), td:nth-child(1)
     width: 20.4%
@@ -242,12 +255,25 @@ figcaption
   th:nth-child(4), td:nth-child(4)
     width: 28.9%
 
+//- Cuatro columnas, reparto B (Tabla 5): divisores dibujados en 498 y 914; los centros de los
+//- `th` (406, 584, 768, 1099), medidos sobre los píxeles oscuros de la cabecera del PDF,
+//- sitúan las cuatro columnas en 291 / 505 / 647 / 900 / 1310.
+.tabla-a.tabla--4col-b
+  th:nth-child(1), td:nth-child(1)
+    width: 21.0%
+  th:nth-child(2), td:nth-child(2)
+    width: 13.9%
+  th:nth-child(3), td:nth-child(3)
+    width: 24.8%
+  th:nth-child(4), td:nth-child(4)
+    width: 40.3%
+
 //- ===========================================================================
 //- TEMA 2
 //- ===========================================================================
 //- El panel que abre el tema y el del 2.4 son `.bloque-texto-g` del kit sobre el verde
 //- oscuro de la paleta (#1A5307), que no es ninguno de los cuatro colores con modificador.
-.bloque-texto-g--t2
+.bloque-texto-g--oscuro
   background-color: $color-primario-vo
 
 //- Línea de tiempo del 2.4 (`LineaTiempoE`). El kit pone el hilo al 25 % del ancho; el XD lo
@@ -309,3 +335,24 @@ figcaption
 
   
  
+//- ===========================================================================
+//- TEMA 3
+//- ===========================================================================
+//- `ImagenInfografica` del 3.6. El XD dibuja el punto como un círculo de 63 px #FEB241 sobre
+//- una imagen de 1020 (6,2 %), con un disco interior de 32 px #982C03 y el «+» en blanco; la
+//- tarjeta emergente mide 372 y es #E8CB91 (`.color-secundario`). El kit trae el punto al
+//- 2,5 % y la tarjeta a 300.
+.img-infografica--cf10
+  .img-infografica__item
+    width: 6.2%
+    &__numero
+      width: 50%
+      height: 50%
+      border-radius: 50%
+      background-color: $color-acento-botones
+      color: $white !important
+      display: flex
+      align-items: center
+      justify-content: center
+  .img-infografica__card
+    width: 372px

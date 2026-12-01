@@ -11,7 +11,7 @@
 
     .row.justify-content-center.mt-4(data-aos="fade-down")
       .col-lg-10
-        .bloque-texto-g.bloque-texto-g--t2.p-4
+        .bloque-texto-g.bloque-texto-g--oscuro.p-4
           .bloque-texto-g__img(:style="{'background-image': `url(${require_src('@/assets/curso/temas/t2/foto-1.png')})`}")
           .bloque-texto-g__texto.p-4
             p.mb-0 La utilidad de un levantamiento depende de que sus mediciones respondan a la decisión que se necesita tomar. Para estimar el área de siembra interesa conocer el contorno del lote y distinguirlo de las zonas que se excluirán del cultivo. Para diseñar un drenaje también se necesitan las cotas, los cambios de pendiente y la ubicación de las posibles salidas del agua. El propósito del trabajo orienta la selección del método, los equipos y los puntos que se medirán en campo.
@@ -148,7 +148,7 @@
     #t_2_4.titulo-segundo.color-acento-contenido
       h2 2.4 Normativa del IGAC aplicable a la topografía
 
-    .bloque-texto-g.bloque-texto-g--t2.p-4(data-aos="fade-down")
+    .bloque-texto-g.bloque-texto-g--oscuro.p-4(data-aos="fade-down")
       .bloque-texto-g__img(:style="{'background-image': `url(${require_src('@/assets/curso/temas/t2/foto-3.png')})`}")
       .bloque-texto-g__texto.p-4
         p.mb-0 En Colombia, el Instituto Geográfico Agustín Codazzi (IGAC) expide especificaciones técnicas en ámbitos como la cartografía básica oficial y el levantamiento predial. Para determinar qué documento corresponde, primero se identifica el propósito del trabajo. Un levantamiento para planear labores internas en una finca se organiza según las necesidades técnicas del proyecto. Si el producto se va a presentar en un trámite predial o se requiere como cartografía básica oficial, también se deben revisar las disposiciones aplicables y las condiciones de entrega de la entidad correspondiente.
