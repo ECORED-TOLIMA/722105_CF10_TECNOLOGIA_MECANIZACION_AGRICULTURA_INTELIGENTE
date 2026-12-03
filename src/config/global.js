@@ -120,7 +120,7 @@ export default {
           },
           {
             numero: '3.2',
-            titulo: 'Datum, elipsoide y geoide',
+            titulo: '<em>Datum</em>, elipsoide y geoide',
             hash: 't_3_2',
           },
           {
@@ -353,51 +353,51 @@ export default {
   referencias: [
     {
       referencia:
-        'Agencia Nacional de Tierras. (2025). <em>Realización de levantamientos topográficos por método indirecto: casos puntuales</em> (Instructivo GINFO-I-013, versión 5).',
+        'Agencia Nacional de Tierras. (2025). Realización de levantamientos topográficos por método indirecto: casos puntuales (Instructivo GINFO-I-013, versión 5).',
       link: '',
     },
     {
       referencia:
-        'Bundesamt für Kartographie und Geodäsie. (s. f.). <em>Ntrip – Networked Transport of RTCM via Internet Protocol.</em>',
+        'Bundesamt für Kartographie und Geodäsie. (s. f.). Ntrip – Networked Transport of RTCM via Internet Protocol.',
       link: '',
     },
     {
       referencia:
-        'Casanova Matera, L. (2002). <em>Topografía plana.</em> Universidad de Los Andes.',
+        'Casanova Matera, L. (2002). Topografía plana. Universidad de Los Andes.',
       link: '',
     },
     {
       referencia:
-        'European Union Agency for the Space Programme. (s. f.). <em>What is GNSS.</em>',
+        'European Union Agency for the Space Programme. (s. f.). What is GNSS.',
       link: '',
     },
     {
       referencia:
-        'Instituto Geográfico Agustín Codazzi. (2018). <em>Resolución 643 de 2018.</em>',
+        'Instituto Geográfico Agustín Codazzi. (2018). Resolución 643 de 2018.',
       link: '',
     },
     {
       referencia:
-        'Instituto Geográfico Agustín Codazzi. (2020). <em>Resolución 471 de 2020.</em>',
+        'Instituto Geográfico Agustín Codazzi. (2020). Resolución 471 de 2020.',
       link: '',
     },
     {
       referencia:
-        'Instituto Geográfico Agustín Codazzi. (2021). <em>Resolución 370 de 2021.</em>',
+        'Instituto Geográfico Agustín Codazzi. (2021). Resolución 370 de 2021.',
       link: '',
     },
     {
       referencia:
-        'International Rice Research Institute. (2013). <em>Laser leveling training manual.</em>',
+        'International Rice Research Institute. (2013). Laser leveling training manual.',
       link: '',
     },
     {
       referencia:
-        'Organización de las Naciones Unidas para la Alimentación y la Agricultura, &amp; Ministerio de Ambiente y Desarrollo Sostenible. (2018). <em>Guía de buenas prácticas para la gestión y uso sostenible de los suelos en áreas rurales.</em>',
+        'Organización de las Naciones Unidas para la Alimentación y la Agricultura, &amp; Ministerio de Ambiente y Desarrollo Sostenible. (2018). Guía de buenas prácticas para la gestión y uso sostenible de los suelos en áreas rurales.',
       link: '',
     },
     {
-      referencia: 'Trimble. (s. f.). <em>Servicio de corrección RTX.</em>',
+      referencia: 'Trimble. (s. f.). Servicio de corrección RTX.',
       link: '',
     },
   ],

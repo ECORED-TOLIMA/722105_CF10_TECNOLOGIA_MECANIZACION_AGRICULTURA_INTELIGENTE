@@ -26,7 +26,7 @@ export default {
       // el kit sólo muestra 10 de las 20: barajar es OBLIGATORIO
       barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
-      titulo_reprobado: 'VUELVE A INTENTARLO',
+      titulo_reprobado: 'VUELVA A INTENTARLO',
       // `mensaje_final_*`, NO `mensaje_*`: es el nombre que lee
       // `actividadCuestionario/Actividad.vue` del kit (1.0.9). Con el nombre corto los dos
       // mensajes finales del docx no se pintan nunca y no salta ningún error.
@@ -422,7 +422,7 @@ export default {
             },
             {
               id: 'c',
-              texto: 'Mercator Web.',
+              texto: 'Mercator <em>Web</em>.',
               esCorrecta: false,
             },
             {

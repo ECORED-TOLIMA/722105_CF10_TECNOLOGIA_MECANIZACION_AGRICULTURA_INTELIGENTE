@@ -340,7 +340,7 @@
             p.mb-0 Sector alto, aproximadamente a 5 m al norte de la compuerta principal, fuera de la franja de tránsito de maquinaria.
           .tarjeta.color-secundario.p-3(x="86.7%" y="39.1%" numero="+")
             .h5.mb-2 Posición horizontal
-            p.mb-0 En este ejemplo, la ubicación del mojón se identifica mediante el croquis de campo. Si se miden coordenadas, se registra también el sistema en el que se expresan.
+            p.mb-0 Se registra la ubicación del mojón mediante referencias de campo o coordenadas. Cuando se utilizan coordenadas, se indica el sistema de referencia en el que se expresan.
           .tarjeta.color-secundario.p-3(x="13.3%" y="62.9%" numero="+")
             .h5.mb-2 Materialización
             p.mb-0 Mojón de concreto con pin metálico. La cota corresponde a la parte superior del pin.
