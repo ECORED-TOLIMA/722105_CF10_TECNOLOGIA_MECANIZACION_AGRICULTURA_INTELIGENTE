@@ -74,17 +74,17 @@
         em Datum
         | , elipsoide y geoide
 
-    p(data-aos="fade-down") La superficie de la tierra presenta irregularidades. Para calcular posiciones y alturas se utilizan referencias que cumplen funciones distintas. Los siguientes conceptos permiten entender cómo se relaciona una medición con el modelo sobre el cual se expresa:
+    p(data-aos="fade-down") La superficie de la Tierra presenta irregularidades. Para calcular posiciones y alturas se utilizan referencias que cumplen funciones distintas. Los siguientes conceptos permiten entender cómo se relaciona una medición con el modelo sobre el cual se expresa:
 
     .row.justify-content-center.align-items-start.mt-4
       .col-lg-7
         AcordionA.acordion--cf10(tipo="b")
           .row(titulo="<em>Datum</em> geodésico")
             .col-12
-              p.mb-0 Establece la referencia a la que se vinculan las coordenadas. Define cómo se sitúa y orienta el sistema respecto a la tierra. En Colombia, MAGNA-SIRGAS es el marco geodésico de referencia en el que se apoya la proyección oficial Origen Nacional. Indicar que un dato se obtuvo con GNSS describe el método de medición. Registrar su marco de referencia permite interpretar las coordenadas obtenidas.
+              p.mb-0 Establece la referencia a la que se vinculan las coordenadas. Define cómo se sitúa y orienta el sistema respecto a la Tierra. En Colombia, MAGNA-SIRGAS es el marco geodésico de referencia en el que se apoya la proyección oficial Origen Nacional. Indicar que un dato se obtuvo con GNSS describe el método de medición. Registrar su marco de referencia permite interpretar las coordenadas obtenidas.
           .row(titulo="Elipsoide")
             .col-12
-              p.mb-0 Es una superficie matemática regular que aproxima la forma de la tierra. Sirve como referencia para calcular posiciones geográficas y para expresar la altura elipsoidal, representada por \(h\). Por ejemplo, una altura obtenida mediante GNSS puede estar referida al elipsoide y requerir una conversión antes de compararla con una altura física.
+              p.mb-0 Es una superficie matemática regular que aproxima la forma de la Tierra. Sirve como referencia para calcular posiciones geográficas y para expresar la altura elipsoidal, representada por \(h\). Por ejemplo, una altura obtenida mediante GNSS puede estar referida al elipsoide y requerir una conversión antes de compararla con una altura física.
           .row(titulo="Geoide")
             .col-12
               p.mb-0 Es una superficie definida por el campo de gravedad terrestre que se aproxima al nivel medio del mar y se prolonga bajo los continentes. Su forma es irregular. La separación entre el geoide y el elipsoide se conoce como ondulación geoidal y se representa mediante \(N\). Este concepto ayuda a entender por qué una altura elipsoidal y una altura física pueden tener valores diferentes para el mismo punto.
@@ -178,7 +178,7 @@
                 td Confirmar el orden de las coordenadas y verificar la ubicación de un punto conocido en el plano.
               tr
                 td Se recibe un plano antiguo y se quiere integrar con datos en Origen Nacional.
-                td Identificar el datum y la proyección del plano antiguo antes de convertir o transformar las coordenadas.
+                td Identificar el <em>datum</em> y la proyección del plano antiguo antes de convertir o transformar las coordenadas.
                 td Comparar puntos reconocibles en ambos conjuntos de datos y revisar las diferencias.
               tr
                 td Se tienen coordenadas locales y se quiere integrar el lote con otra cartografía.
@@ -194,7 +194,7 @@
     separador
 
     #t_3_5.titulo-segundo.color-acento-contenido
-      h2 3.5 Triangulación, azimut, rumbo y contra azimut
+      h2 3.5 Triangulación, azimut, rumbo y contraazimut
 
     .row.align-items-start(data-aos="fade-down")
       .col-lg-4.mb-4.mb-lg-0
@@ -235,7 +235,7 @@
                 img(src="@/assets/curso/temas/t3/icono-contra-azimut.svg" style="width: 61px")
             .col
               p
-                b Contra azimut
+                b Contraazimut
               p.mb-0 Azimut de la misma línea en sentido contrario. Se obtiene sumando 180° al azimut de ida si es menor que 180°, o restando 180° si es igual o mayor que ese valor.
 
     p.mt-4(data-aos="fade-down") Complementando lo anterior, la siguiente figura muestra el alineamiento A–B en el cuadrante sureste. El azimut se mide desde el norte y el rumbo desde el sur hacia el este. Ambas lecturas describen la misma dirección:
@@ -302,7 +302,7 @@
     .row.align-items-start(data-aos="fade-down")
       .col-lg-8
         .cajon.color-primario.p-4
-          p.mb-0 Un punto de control es una referencia cuya posición horizontal, altura o ambas se han determinado con la calidad requerida para un levantamiento. Un punto con coordenadas planas conocidas puede servir para orientar el trabajo en planta. Un punto con altura conocida permite iniciar o comprobar una nivelación. Este último se conoce como banco de nivel o BM, por la expresión inglesa Bench Mark.
+          p.mb-0 Un punto de control es una referencia cuya posición horizontal, altura o ambas se han determinado con la calidad requerida para un levantamiento. Un punto con coordenadas planas conocidas puede servir para orientar el trabajo en planta. Un punto con altura conocida permite iniciar o comprobar una nivelación. Este último se conoce como banco de nivel o BM, por la expresión inglesa <em>bench mark</em>.
         p.mt-4.mb-0 La Red Geodésica Nacional del IGAC ofrece referencias para vincular los levantamientos a sistemas conocidos. Su visor permite consultar, entre otras, la red activa de estaciones GNSS de operación continua, la red pasiva de vértices materializados en el terreno y la red de control vertical con puntos de altura determinada mediante nivelación geodésica. La referencia se selecciona según el tipo de información que exige el proyecto.
       .col-lg-4.mt-4.mt-lg-0
         figure

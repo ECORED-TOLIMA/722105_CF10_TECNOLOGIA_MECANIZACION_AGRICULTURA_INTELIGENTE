@@ -135,7 +135,7 @@ export default {
           },
           {
             numero: '3.5',
-            titulo: 'Triangulación, azimut, rumbo y contra azimut',
+            titulo: 'Triangulación, azimut, rumbo y contraazimut',
             hash: 't_3_5',
           },
           {
@@ -158,7 +158,8 @@ export default {
           },
           {
             numero: '4.2',
-            titulo: 'Componentes, accesorios, firmware y ficha técnica',
+            titulo:
+              'Componentes, accesorios, <em>firmware</em> y ficha técnica',
             hash: 't_4_2',
           },
           {
