@@ -291,7 +291,7 @@ export default {
         'altura de un punto respecto a un plano o una superficie de referencia.',
     },
     {
-      termino: 'Datum',
+      termino: '<em>Datum</em>',
       significado:
         'referencia geodésica que define cómo se sitúa y orienta el modelo terrestre empleado para expresar coordenadas.',
     },
@@ -435,7 +435,7 @@ export default {
       ],
     },
     {
-      titulo: 'DISEÑADOR Y DESARROLLADOR DE RECURSOS EDUCATIVOS DIGITALES',
+      titulo: 'DISEÑO Y DESARROLLO DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
           nombre: 'Juan Daniel Polanco Muñoz',
