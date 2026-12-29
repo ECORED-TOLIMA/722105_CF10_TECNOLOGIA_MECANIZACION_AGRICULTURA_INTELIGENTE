@@ -298,7 +298,7 @@ export default {
     {
       termino: 'Elipsoide',
       significado:
-        'superficie matemática que aproxima la forma de la tierra y sirve de referencia para las alturas que proporciona el GNSS.',
+        'superficie matemática que aproxima la forma de la Tierra y sirve de referencia para las alturas que proporciona el GNSS.',
     },
     {
       termino: 'Geoide',
