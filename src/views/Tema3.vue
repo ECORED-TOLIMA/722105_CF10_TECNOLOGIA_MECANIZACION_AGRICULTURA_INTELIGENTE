@@ -291,7 +291,7 @@
             .col
               p
                 b Ejemplo de ida y retorno por un mismo alineamiento
-              p Si el azimut de A hacia B es de 125°, la dirección está en el cuadrante sureste. El rumbo se obtiene restando 125° de 180°, lo que da S 55° E. Para expresar la dirección de B hacia A, se suman 180° al azimut de ida. El contra azimut es 305° y su rumbo es N 55° O.
+              p Si el azimut de A hacia B es de 125°, la dirección está en el cuadrante sureste. El rumbo se obtiene restando 125° de 180°, lo que da S 55° E. Para expresar la dirección de B hacia A, se suman 180° al azimut de ida. El contraazimut es 305° y su rumbo es N 55° O.
               p.mb-0 Si la distancia horizontal de A a B es de 100,00 m, al aplicar las relaciones trigonométricas del tema 1 se obtiene un cambio de +81,92 m en el este y −57,36 m en el norte. El signo positivo indica desplazamiento hacia el este y el negativo, hacia el sur. Ambos resultados coinciden con la ubicación de B en el cuadrante sureste.
 
     separador
