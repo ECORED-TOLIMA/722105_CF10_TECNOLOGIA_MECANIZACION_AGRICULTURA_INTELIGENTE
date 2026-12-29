@@ -151,7 +151,7 @@
 
     .row.align-items-start(data-aos="fade-down")
       .col-lg-8
-        p Una proyección cartográfica es una relación matemática que permite representar posiciones de la tierra sobre un plano. Al trasladar una superficie curva a una representación plana, se introducen deformaciones que dependen de la proyección y del lugar. Por ello, si un proyecto exige alta precisión, se debe distinguir entre las distancias horizontales medidas en el terreno y las distancias calculadas a partir de coordenadas proyectadas.
+        p Una proyección cartográfica es una relación matemática que permite representar posiciones de la Tierra sobre un plano. Al trasladar una superficie curva a una representación plana, se introducen deformaciones que dependen de la proyección y del lugar. Por ello, si un proyecto exige alta precisión, se debe distinguir entre las distancias horizontales medidas en el terreno y las distancias calculadas a partir de coordenadas proyectadas.
         .cajon.color-primario.p-4
           p.mb-0 En Colombia, la Resolución IGAC 370 de 2021 establece MAGNA-SIRGAS / Origen Nacional, identificado con el código EPSG:9377, como el sistema oficial de coordenadas planas. Utiliza la proyección Transversa de Mercator y asigna al origen valores convencionales de falso este y falso norte. Estos valores forman parte de la definición del sistema y se incorporan al expresar las posiciones en metros.
         p.mt-4.mb-0 Antes de combinar datos de distintos orígenes, conviene identificar qué operación se necesita. La siguiente tabla ejemplifica cómo cambia el procedimiento según la información disponible y el resultado esperado:
